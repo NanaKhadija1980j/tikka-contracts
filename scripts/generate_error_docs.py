@@ -10,6 +10,8 @@ import sys
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def parse_error_enum(file_path):
     """Parse the Error enum from the Rust source file."""
     with open(file_path, 'r') as f:
